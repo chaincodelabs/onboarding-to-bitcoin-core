@@ -35,7 +35,7 @@ Block Reward::
 Block Subsidy::
     An amount included in each new block as a reward by the network to the miner who found the Proof-of-Work solution.
     Approximately every four years, or more accurately every 210,000 blocks, the block reward is halved.
-    It is currently 6.25 BTC per block.
+    It is currently 3.125 BTC per block (the fourth halving occurred at block 840,000 on 20 April 2024, cutting the subsidy from 6.25 to 3.125 BTC).
 
 Byzantine Generals Problem::
     A reliable computer system must be able to cope with the failure of one or more of its components.
@@ -139,7 +139,7 @@ Genesis Block::
 
 Halving::
     A halving event occurs when the block reward is cut in half, which happens approximately every four years (or precisely every 210,000 blocks).
-    Bitcoin already had three halving events: in 2012 (from 50 to 25 BTC), in 2016 (from 25 to 12.5 BTC), and in 2020 (from 12.5 to 6.25 BTC).
+    Bitcoin has had four halving events: in 2012 (from 50 to 25 BTC), in 2016 (from 25 to 12.5 BTC), in 2020 (from 12.5 to 6.25 BTC), and in April 2024 (from 6.25 to 3.125 BTC at block 840,000).
 
 Hard Fork::
     A loosening of consensus rules, such that transactions obeying the new ruleset _may_ appear invalid to old, un-upgraded nodes.
